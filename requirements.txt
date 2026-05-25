@@ -1,0 +1,22 @@
+# 指定 PyTorch (CUDA 12.8) 官方下载源
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+# 深度学习底层框架
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+
+# 大语言模型微调生态 (Hugging Face)
+transformers==5.5.3
+datasets==4.8.4
+peft==0.18.1
+evaluate==0.4.6
+
+# 联邦学习框架及多进程后端
+flwr==1.28.0
+ray==2.51.1
+
+# 数据处理、进度展示与可视化
+numpy==2.2.6
+tqdm==4.67.3
+matplotlib==3.10.8
+scikit-learn==1.7.2
